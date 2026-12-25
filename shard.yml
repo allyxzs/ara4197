@@ -1,0 +1,10 @@
+name: ara4197
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Memories with Pets Caregiver — Daily-care assistant for memories with pets with a checklist, notes and warning signs (ARA 4197, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4197:
+    main: src/main.cr
