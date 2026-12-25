@@ -1,0 +1,33 @@
+{
+ "n": 4197,
+ "name": "Memories with Pets Caregiver",
+ "function": "Daily-care assistant for memories with pets with a checklist, notes and warning signs",
+ "palette": "#f0abfc",
+ "layout": "rail",
+ "port": 41970,
+ "defaults": [
+  30.0,
+  11.0,
+  3.0,
+  7.0
+ ],
+ "result": [
+  19.0,
+  2.71,
+  30.0,
+  36.67
+ ],
+ "inputs": [
+  "Checklist items",
+  "Checked today",
+  "Checks per day",
+  "Days in this cycle"
+ ],
+ "outputs": [
+  "Items still open",
+  "Needed per day",
+  "Projected checked",
+  "Checked so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"18\" y=\"24\" width=\"84\" height=\"72\" rx=\"10\" fill=\"none\" stroke=\"#f0abfc\" stroke-width=\"8\"/><circle cx=\"42\" cy=\"46\" r=\"8\" fill=\"#f0abfc\"/><path d=\"M24 88 L50 60 L68 76 L82 64 L98 88Z\" fill=\"#f0abfc\"/></svg>"
+}
